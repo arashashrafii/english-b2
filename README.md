@@ -1,2 +1,13 @@
-# english-b2
-Personal English B1-to-B2 learning plan, weekly practice and evidence.
+# English B1 → B2
+
+Arash's private personal learning project. This is not a software product or Zehno.
+
+**Goal:** Reach practical, independently demonstrated CEFR B2 English, then move to maintenance.  
+**Starting point:** approximate B1 speaking; listening self-report 40–50% of a typical video without subtitles. Reading and writing have not been independently assessed.  
+**Commitment:** 60 minutes × 5 days (Sunday–Thursday) per week. Nine months is an estimate, not a deadline or guarantee.  
+**Current week:** [Week 01](weeks/2026-12-27.md) | [Learning plan](PLAN.md) | [Progress and evidence](PROGRESS.md).
+
+The assistant leads lessons and records only verified performance. Arash practices and makes scope decisions. ClickUp is the personal schedule, GitHub is the curriculum and evidence record. Current ClickUp time commitments are preserved until the migration is verified.
+
+خلاصه: پنج جلسهٔ یک‌ساعته در هفته، هدف B2 واقعی، تمرین مکالمه و شنیدار با بازخورد دقیق و مرور هفتگی. مدت ۹ ماه تخمینی است.  
+[Shared operating rules](https://github.com/arashashrafii/ai-cod-assistant-and-policy/blob/main/RULES.md).
