@@ -37,5 +37,6 @@ At weekly review: planned versus actual time; independent outcome evidence; at m
 - [Oral corrective feedback meta-analysis](https://www.cambridge.org/core/journals/studies-in-second-language-acquisition/article/abs/oral-feedback-in-classroom-sla/4999EE1C8379B2BF026B148EAF373CA1).
 - [Council of Europe CEFR global scale](https://www.coe.int/en/web/common-European-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale) for the outcome (paraphrased).
 - [Paul Nation: The Four Strands (2007)](https://www.victoria.ac.nz/__data/assets/pdf_file/0019/1626121/2007-Four-strands.pdf), balanced meaning-focused input/output, explicit focus and fluency.
+- [Cambridge English Grammar Profile](https://www.cambridge.org/elt/blog/2015/11/11/introducing-english-grammar-profile-1-building-profile/) for alternative structures/examples when useful; no finite mandatory grammar list.
 - [British Council / Eaquals Core Inventory](https://www.teachingenglish.org.uk/sites/teacheng/files/pub-british-council-eaquals-core-inventoryv2.pdf), optional examples of skills/structures, not a universal list.
 - [Spaced practice meta-analysis](https://doi.org/10.1111/lang.12479); the 1/3/7-day intervals are a trial, not prescribed by the paper.
