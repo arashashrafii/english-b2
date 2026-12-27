@@ -2,7 +2,7 @@
 
 ## Outcome, baseline and constraints
 - Learner: Arash; American English for daily life, technology, politics/news, psychology, entrepreneurship and work.
-- Speaking estimate B1 (not certified). After more than one year of conversational practice, the main bottleneck reported is grammar/independent sentence construction; past tense consistency and word retrieval sometimes cause pauses. Listening estimate 40–50% is self-reported, not a test result. Baseline for other skills pending.
+- Speaking estimate B1 (not certified). After more than one year of conversational practice, the main bottleneck reported is grammar/independent sentence construction; past tense consistency and word retrieval sometimes cause pauses. Observed diagnostic targets: word order, question/negative form and base verb after did, past vs present perfect, articles/prepositions, depend on / for motivation, and to after try/how. These are hypotheses until checked in an independent sample. Listening estimate 40–50% is self-reported, not a test result. Baseline for other skills pending.
 - Target: practical B2 across listening, reading, spoken interaction/production, and writing. At B2, explain a view and reasons/options, understand central ideas of more complex spoken/written material, sustain ordinary spontaneous dialogue and produce clear detailed text. Use the actual CEFR descriptors rather than counting lessons.
 - Start 2026-12-27; first review 2027-01-01. Four-week evaluation around 2027-01-24, 90-day checkpoint 2027-03-27 and approximate nine-month target 2027-09-27 (roughly 195 scheduled hours). Change duration on evidence, not wishful thinking.
 - Time: five 60-minute sessions Sun–Thu; no extra required homework. No additional paid service. Friday: assistant reviews evidence; leisure reading is optional. When traveling/driving use audio-only, short simple instructions, no visual or writing tasks.
@@ -13,13 +13,13 @@
 3. 15 min **focused improvement**: identify only 1–2 recurring meaningful errors, give one short explanation and varied examples, ask him to produce new sentences without prompting the answer.
 4. 15 min **fluency**: retell a familiar story and then apply the skill in a new situation. Retrieve a previous pattern next session, approximately after 3 and 7 days, based on evidence rather than a rigid formula.
 
-Do not rephrase correct sentences, offer automatic praise or teach unrelated grammar. Start morning practice with an English greeting. Use English slowly and clearly unless Persian is requested for explanation. Begin practice on the phrase “Start my English practice.” The learner may use Persian reading of Thinking, Fast and Slow during one weekly session; ask which concept was actually read and discuss it in English. No compulsory chapter/page count.
+Do not rephrase correct sentences, offer automatic praise or teach unrelated grammar. Start morning practice with an English greeting. Use English slowly and clearly unless Persian is requested for explanation. Begin practice on the phrase “Start my English practice.” Reconstruct the story with different times and contexts (inspired by the learner’s experience with Hoge); do not simply repeat memorized sentences. The learner may use Persian reading of Thinking, Fast and Slow during one weekly session; ask which concept was actually read and discuss it in English. No compulsory chapter/page count.
 
 ## Nine-month direction
 | Phase | Main outcomes | Examples |
 |---|---|---|
 | Months 1–3 | Stable B1 foundation, independent and coherent everyday stories | Simple/continuous past, present perfect vs past simple, future time, questions and negatives, word order, articles, prepositions, verb patterns and linking ideas |
-| Months 4–6 | Extend comprehension and arguments toward B2 | Conditionals, possibility and opinion, reporting, relative clauses, passive, comparisons and explaining reasoning; technical/news/psychology contexts |
+| Months 4–6 | Extend comprehension and arguments toward B2 | Conditionals, modal deduction, possibility and opinion, reported speech, relative clauses, passive, comparisons, discourse connectors, narrative tenses, wish and future forms as needed; technical/news/psychology contexts |
 | Months 7–9 | Transfer to spontaneous unfamiliar topics | Explain complex ideas, defend a view, compare options, respond to unexpected questions, clarify and repair misunderstandings |
 
 This is a course direction, not a fixed sequence of compulsory grammar rules. Select one concrete skill per week from actual evidence. Plan only one week in detail. A session is not mastered if the learner can only repeat a corrected example.
@@ -31,6 +31,8 @@ This is a course direction, not a fixed sequence of compulsory grammar rules. Se
 - Completion: across multiple fresh, unassisted tasks, assess all four skill areas against official B2 descriptors; recommend an independent CEFR-aligned assessment if feasible. No guaranteed B2 claim until credible evidence. After reaching the agreed criterion, transition to maintenance.
 
 At weekly review: planned versus actual time; independent outcome evidence; at most two priority errors; decide continue/repeat/simplify; choose one improvement and next week’s five sessions. Write one compact record in the progress file and link from the current issue or project update, never duplicate the curriculum elsewhere.
+
+ClickUp [main goal](https://app.clickup.com/t/1k5qhvydw2p) retains the calendar and high-level outcome; daily lesson content and evidence live here. Only five current-week appointments are scheduled.
 
 ## Research basis
 - [CEFR qualitative aspects of spoken language use](https://www.coe.int/en/web/common-european-framework-reference-languages/table-3-cefr-3.3-common-reference-levels-qualitative-aspects-of-spoken-language-use).
