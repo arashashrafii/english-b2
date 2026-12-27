@@ -7,7 +7,7 @@ Before working, read the canonical [Operating Rules](https://github.com/arashash
 - Project: [English B2](https://github.com/arashashrafii/english-b2); owner/learner: Arash Ashrafi.
 - Purpose: personal English learning, not software. Phase: active B1-to-B2 learning; maintenance only once achieved.
 - [Private project board](https://github.com/users/arashashrafii/projects/6); [current week #1](https://github.com/arashashrafii/english-b2/issues/1); [plan](PLAN.md), [current progress](PROGRESS.md).
-- All lesson content and evidence live here. ClickUp keeps time commitments and links. Current ClickUp details are pending reconciliation because of its daily limit; do not create duplicate sessions or discard previous material.
+- All lesson content and evidence live here. ClickUp keeps time commitments and links. Initial five lessons and goal were reconciled from the signed-in ClickUp website on December 27. The existing ClickUp appointments retain their dates, time estimates and status, with links to the repository. Do not create duplicate sessions or discard previous material.
 
 ## Outcomes and constraints
 - Read [PLAN.md](PLAN.md) for the outcome, baseline, evaluation dates, evidence rubric and daily methods. B1 estimate is provisional. No claim of certified B2.
