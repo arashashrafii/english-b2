@@ -1,7 +1,7 @@
 # AGENTS.md
 
 ## Shared operating rules
-Before working, read the canonical [Operating Rules](https://github.com/arashashrafii/ai-cod-assistant-and-policy/blob/main/RULES.md). Follow those rules; do not copy them. If access is missing, report that limitation.
+Before working, read the canonical [Operating Rules](https://github.com/arashashrafii/operating-rules/blob/main/RULES.md). Follow those rules; do not copy them. If access is missing, report that limitation.
 
 ## Project context
 - Project: [English B2](https://github.com/arashashrafii/english-b2); owner/learner: Arash Ashrafi.
