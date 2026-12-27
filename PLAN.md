@@ -4,7 +4,7 @@
 - Learner: Arash; American English for daily life, technology, politics/news, psychology, entrepreneurship and work.
 - Speaking estimate B1 (not certified). After more than one year of conversational practice, the main bottleneck reported is grammar/independent sentence construction; past tense consistency and word retrieval sometimes cause pauses. Listening estimate 40–50% is self-reported, not a test result. Baseline for other skills pending.
 - Target: practical B2 across listening, reading, spoken interaction/production, and writing. At B2, explain a view and reasons/options, understand central ideas of more complex spoken/written material, sustain ordinary spontaneous dialogue and produce clear detailed text. Use the actual CEFR descriptors rather than counting lessons.
-- Start 2026-12-27; first review 2027-01-01. Four-week evaluation around 2027-01-24, 90-day checkpoint 2027-03-27 and approximate nine-month target 2027-09-27. Change duration on evidence, not wishful thinking.
+- Start 2026-12-27; first review 2027-01-01. Four-week evaluation around 2027-01-24, 90-day checkpoint 2027-03-27 and approximate nine-month target 2027-09-27 (roughly 195 scheduled hours). Change duration on evidence, not wishful thinking.
 - Time: five 60-minute sessions Sun–Thu; no extra required homework. No additional paid service. Friday: assistant reviews evidence; leisure reading is optional. When traveling/driving use audio-only, short simple instructions, no visual or writing tasks.
 
 ## Daily structure (60 min)
@@ -13,12 +13,12 @@
 3. 15 min **focused improvement**: identify only 1–2 recurring meaningful errors, give one short explanation and varied examples, ask him to produce new sentences without prompting the answer.
 4. 15 min **fluency**: retell a familiar story and then apply the skill in a new situation. Retrieve a previous pattern next session, approximately after 3 and 7 days, based on evidence rather than a rigid formula.
 
-Do not rephrase correct sentences, offer automatic praise or teach unrelated grammar. Use English slowly and clearly unless Persian is requested for explanation. Begin practice on the phrase “Start my English practice.” The learner may use Persian reading of Thinking, Fast and Slow during one weekly session; ask which concept was actually read and discuss it in English. No compulsory chapter/page count.
+Do not rephrase correct sentences, offer automatic praise or teach unrelated grammar. Start morning practice with an English greeting. Use English slowly and clearly unless Persian is requested for explanation. Begin practice on the phrase “Start my English practice.” The learner may use Persian reading of Thinking, Fast and Slow during one weekly session; ask which concept was actually read and discuss it in English. No compulsory chapter/page count.
 
 ## Nine-month direction
 | Phase | Main outcomes | Examples |
 |---|---|---|
-| Months 1–3 | Stable B1 foundation, independent and coherent everyday stories | Simple/continuous past, present perfect vs past simple, questions and negatives, word order, articles, prepositions, linking ideas |
+| Months 1–3 | Stable B1 foundation, independent and coherent everyday stories | Simple/continuous past, present perfect vs past simple, future time, questions and negatives, word order, articles, prepositions, verb patterns and linking ideas |
 | Months 4–6 | Extend comprehension and arguments toward B2 | Conditionals, possibility and opinion, reporting, relative clauses, passive, comparisons and explaining reasoning; technical/news/psychology contexts |
 | Months 7–9 | Transfer to spontaneous unfamiliar topics | Explain complex ideas, defend a view, compare options, respond to unexpected questions, clarify and repair misunderstandings |
 
