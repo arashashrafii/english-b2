@@ -21,5 +21,12 @@ Vera reviewed an anonymized transcript of the opening narrative and separately l
 
 Priorities: (1) independent use of past continuous versus past simple in context; (2) irregular past retrieval and tense consistency. Next: fresh unmodeled 2–3-minute familiar narrative with natural follow-ups, no feedback until completion; record actual timing/audio only if available, keep spontaneous and prompted performance separate. Full baseline and session completion remain pending. Vera's independent findings are being passed to Ava for a bounded method/resource proposal; no curriculum change yet.
 
+## 2026-12-28 — Vera, independent teacher-process review
+
+- **Partial:** plan preparation (stated consulted only after learner challenged; prior-feedback consultation not verified); opening independent assessment (collected narrative after unrelated questions/corrections, five-minute duration not established); input, conversation and focused practice (observed but no verified block duration; repeated/directed prompts and explanations conflicted with brevity preference); mobile teaching (eventual audio-only, learner repeatedly requested brevity); evidence record (partial status recorded, timing missing).
+- **Missing evidence:** independent fluency retell/new scenario as an end-of-session block; repetitions and guided attempts are not equivalent.
+- **Pass:** did not advance to new grammar without independent use of the current target.
+- **One corrective action for next session:** begin with a fresh, timed, uninterrupted five-minute narrative before any teaching/modeling/correction; log spontaneous target use and verified completion/duration of each phase. Keep feedback after the independent attempt and concise.
+
 ## Weekly review template
 Date / week | Planned vs actual minutes | New speaking sample and assistance | Listening/reading/writing evidence | Target accuracy/retention | 1–2 high-priority errors | Decision and one improvement | Next action.
