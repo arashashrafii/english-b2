@@ -36,5 +36,10 @@ Priorities: (1) independent use of past continuous versus past simple in context
 - Learner can do stationary, focused practice after exercise and breakfast, before starting daily work. Use that time for reading/writing and assessments; do not require extra study hours.
 - Ava will finalize the proposed comparison of two evidence-supported methods; new trial criteria/schedule require owner review.
 
+## 2026-12-28 — Ava's follow-up intake (evening)
+- Learner self-report: real-time retrieval of verb forms beyond simple present, words and sentence structures causes pauses; current workplace priority is team meetings/management (updates, explaining ideas, responding to unplanned questions), travel is secondary. No recent real English meeting baseline; self-report is not a score.
+- Ava's provisional recommendation: short relevant reading/listening, independent explanation or retell, then simulated work meetings; use focused tense and word-retrieval practice without interruption. Practice material may prioritize professional communication while retaining the broad B2 outcome and existing method trial; no new hours, costs or final method selection.
+- Learner explicitly requested slow, short B1-level English and no automatic repetition or unsolicited Persian. Session ended due to poor audio connection, with intake evidence sufficient for an initial proposal. Independent assessment of four skills and fresh timed opening are still pending; Vera will assess actual outcomes independently.
+
 ## Weekly review template
 Date / week | Planned vs actual minutes | New speaking sample and assistance | Listening/reading/writing evidence | Target accuracy/retention | 1–2 high-priority errors | Decision and one improvement | Next action.
