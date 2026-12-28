@@ -94,3 +94,7 @@ Recommended method: retain the existing plan; use meaningful narrative practice,
 Vera detects evidence and delivery risks; Dot manages corrective actions and asks Arash to decide material changes.
 
 ### 10. Monitoring, reporting and continuous improvement
+
+- After every actual learning session, Dot records date, actual time, planned phase completion, independent versus assisted performance, one or two relevant errors, and the next action in [PROGRESS.md](PROGRESS.md). Never mark a session or mastery complete without evidence.
+- Friday review: Vera independently evaluates learner performance and teaching adherence; Ava proposes at most one essential evidence-based improvement (or none if not justified); Dot records a compact review and schedules the following week's existing five commitments, links evidence to the project board and escalates material decisions to Arash.
+- Compare comparable fresh tasks and actual outcomes across weeks. Continue, repeat, simplify or propose a change based on evidence, not elapsed time or new task counts. Preserve rest and capacity, keep one progress record, and avoid additional tools, reports or costs without demonstrated need.
