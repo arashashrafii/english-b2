@@ -60,6 +60,11 @@ Execution cadence and milestones are defined in section 7. Use the existing plan
 
 ### 7. Schedule and milestones
 
+- Initial independent baseline and Ava's method/resource selection: before the next lesson; record missing baseline evidence rather than invent results.
+- Sunday–Thursday: one 60-minute learning session each day. Dot prepares, teaches and records actual performance; Arash practices.
+- Friday at 10:00 Asia/Tehran: existing weekly review. Vera independently evaluates fresh evidence, then Ava uses the assessment to propose the next week's method, resources and lesson plan; Dot reviews the proposal, records results, schedules five time commitments and brings material decisions to Arash. No new scheduler or duplicate commitments.
+- Checkpoints: 2027-01-24 (four weeks), 2027-03-27 (90 days), and independently demonstrated B2. The nine-month estimate (2027-09-27) is provisional, not a deadline or guarantee. See [PLAN.md](PLAN.md) for assessment details.
+
 ### 8. Success criteria and assessment
 
 ### 9. Risks and constraints
