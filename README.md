@@ -56,7 +56,14 @@ Execution cadence and milestones are defined in section 7. Use the existing plan
 - **Accountable:** Ava, the independent instructional designer; Dot implements the approved methods and resources.
 - **Selection sequence:** Vera first independently evaluates the learner's actual skill baseline and weaknesses. Ava then selects an evidence-informed, personalized teaching method based on the evaluation, B2 goal, learning preferences and five-hour weekly capacity. Only then identify the specific resources and tools needed for that method.
 - **Cost:** zero additional budget; prioritize free resources and existing tools. Any exception requires the owner's approval.
-- **Deliverable:** Ava records exact resources, links, purpose and planned use here or in the linked learning plan. Initial selection is due before the next lesson; reassess at the existing weekly review if learning evidence warrants a change. Specific resources are pending the initial independent evaluation.
+- **Deliverable:** Ava records exact resources, links, purpose and planned use here or in the linked learning plan. Initial selection is due before the next lesson; reassess at the existing weekly review if learning evidence warrants a change. Vera's initial transcript-only evaluation is recorded in [PROGRESS.md](PROGRESS.md); the complete four-skill baseline remains pending.
+
+**Ava's initial resource proposal (2026-12-28; no additional cost):**
+- [ELLLO B2 Lesson 11, conversations 2 and 3](https://www.elllo.org/book/B2/B2-11-Past-Continuous.html): short conversations for identifying background actions and completed events; audio playback/accent not independently verified.
+- [ELLLO — What did you do today?](https://elllo.org/video/grammar/L3-07-PastTense-Video.html): US speaker, irregular past forms in a familiar narrative; listen only when mobile.
+- [ELLLO B1 — Hamburger Shop](https://www.elllo.org/english/talks/001TLKS/003-Todd-US-Hamburger-Shop.htm): reserve unseen audio for independent listening baseline, not teaching. Confirm access and novelty; if audio unavailable mark listening unassessed.
+
+Recommended method: retain the existing plan; use meaningful narrative practice, brief form-focused feedback after speech, spaced retrieval and independent transfer to a new topic. Evidence: [Yang & Lyster](https://doi.org/10.1017/S0272263109990519), [Lambert et al.](https://doi.org/10.1017/S0272263116000085), [Kim & Webb](https://doi.org/10.1111/lang.12479). For the next session keep the agreed five-minute opening assessment before examples; no new quantitative advancement threshold or major schedule change without owner approval. Do not equate repeated modeled responses with independent learning.
 
 ### 7. Schedule and milestones
 
