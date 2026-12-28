@@ -74,6 +74,12 @@ Recommended method: retain the existing plan; use meaningful narrative practice,
 
 ### 8. Success criteria and assessment
 
+**Learner outcome:** independent, practical CEFR B2 in listening, reading, speaking and writing, demonstrated on multiple fresh tasks rather than lesson attendance or repetitions. Vera assesses current baseline, weekly independent target use and delayed retention, and four-week/90-day progress. Use the existing [PLAN assessment rubric](PLAN.md#evaluation): clarity, fluency, accuracy, range and interaction scored independently on the local 0–3 scale; unavailable evidence = NA. Assess all four skills separately at checkpoints. No formal CEFR claim based on this local scale.
+
+**Teaching performance:** Vera evaluates adherence separately from learner performance: preparation, uninterrupted independent opening before feedback, actual time and completion of each planned phase, at most 1–2 recurring corrections, concise/audio-only delivery when mobile, independent transfer, and evidence recording. Record each as pass, partial or missing evidence; do not assume completion.
+
+**Decision:** Dot records the two independent findings in [PROGRESS.md](PROGRESS.md), then Ava proposes an evidence-based adjustment when needed. The owner approves material changes; progress must be demonstrated before advancing. See the initial learner and teacher reviews dated 2026-12-28.
+
 ### 9. Risks and constraints
 
 ### 10. Monitoring, reporting and continuous improvement
