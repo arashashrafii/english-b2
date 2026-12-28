@@ -82,4 +82,15 @@ Recommended method: retain the existing plan; use meaningful narrative practice,
 
 ### 9. Risks and constraints
 
+**Constraints:** five hours per week; zero incremental cost; audio-only, short and low-distraction practice when driving; reading/writing and demanding assessments when safely stationary.
+
+| Risk | Mitigation |
+|---|---|
+| Teacher deviates from agreed lesson plan | Dot checks the current lesson and evidence before teaching; Vera audits adherence. |
+| Repetition without independent improvement | Check fresh unassisted performance and delayed retention; Ava adjusts the method if evidence warrants. |
+| Biased evaluation | Vera receives fresh anonymized samples and rubric without teacher grades or previous role conclusions. |
+| Missing assessment evidence or unavailable assistant | Mark unknown/NA; use the documented plan, resources and progress record to continue without reliance on a single assistant. |
+
+Vera detects evidence and delivery risks; Dot manages corrective actions and asks Arash to decide material changes.
+
 ### 10. Monitoring, reporting and continuous improvement
