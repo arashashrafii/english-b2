@@ -11,3 +11,25 @@ The assistant leads lessons and records only verified performance. Arash practic
 
 خلاصه: پنج جلسهٔ یک‌ساعته در هفته، هدف B2 واقعی، تمرین مکالمه و شنیدار با بازخورد دقیق و مرور هفتگی. مدت ۹ ماه تخمینی است.  
 [Shared operating rules](https://github.com/arashashrafii/operating-rules/blob/main/RULES.md).
+
+## Project definition (to complete together)
+
+### 1. Purpose and objectives
+
+### 2. Scope and boundaries
+
+### 3. Stakeholders
+
+### 4. Roles, responsibilities and decision authority
+
+### 5. Workstreams and deliverables
+
+### 6. Resources and tools
+
+### 7. Schedule and milestones
+
+### 8. Success criteria and assessment
+
+### 9. Risks and constraints
+
+### 10. Monitoring, reporting and continuous improvement
