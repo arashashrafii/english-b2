@@ -1,14 +1,10 @@
 # Learning plan — B1 to B2
 
-## Outcome, baseline and constraints
-- Learner: Arash; American English for daily life, technology, politics/news, psychology, entrepreneurship and work.
-- Speaking estimate B1 (not certified). After more than one year of conversational practice, the main bottleneck reported is grammar/independent sentence construction; past tense consistency and word retrieval sometimes cause pauses. Observed diagnostic targets: word order, question/negative form and base verb after did, past vs present perfect, articles/prepositions, depend on / for motivation, and to after try/how. These are hypotheses until checked in an independent sample. Listening estimate 40–50% is self-reported, not a test result. Baseline for other skills pending.
-- Target: practical B2 across listening, reading, spoken interaction/production, and writing. At B2, explain a view and reasons/options, understand central ideas of more complex spoken/written material, sustain ordinary spontaneous dialogue and produce clear detailed text. Use the actual CEFR descriptors rather than counting lessons.
-- Start 2026-12-27; first review 2027-01-01. Four-week evaluation around 2027-01-24, 90-day checkpoint 2027-03-27 and approximate nine-month target 2027-09-27 (roughly 195 scheduled hours). Change duration on evidence, not wishful thinking.
-- Time: five 60-minute sessions Sun–Thu; no extra required homework. No additional paid service. Friday: assistant reviews evidence; leisure reading is optional. When traveling/driving use audio-only, short simple instructions, no visual or writing tasks.
+## Learning direction and baseline
+See [README](README.md) for project scope, roles, dates, resources and constraints; [PROGRESS](PROGRESS.md) for verified baseline. Speaking estimate is provisional B1, listening 40–50% typical video self-report; other skill baselines pending. After more than a year of practice, independent sentence structure, past-tense retrieval, questions/negatives (base verb after did), articles/prepositions, depend on/for motivation and to after try/how are diagnostic hypotheses, not mastered or proven deficits. B2 means clear spontaneous dialogue, reasoned views, understanding complex spoken/written main ideas and clear detailed writing, tested against CEFR.
 
 ## Daily structure (60 min)
-1. 15 min **input**: understandable listening/reading, grasp meaning and summarize independently.
+1. 15 min **opening + input**: first 5 minutes fresh independent story or retrieval, uninterrupted, no model/correction; then 10 minutes understandable listening/reading and independent meaning check. No timed pressure while driving.
 2. 15 min **communication**: natural conversation on useful topics. Let Arash finish; no correction while he speaks.
 3. 15 min **focused improvement**: identify only 1–2 recurring meaningful errors, give one short explanation and varied examples, ask him to produce new sentences without prompting the answer.
 4. 15 min **fluency**: retell a familiar story and then apply the skill in a new situation. Retrieve a previous pattern next session, approximately after 3 and 7 days, based on evidence rather than a rigid formula.
@@ -39,9 +35,7 @@ This is a course direction, not a fixed sequence of compulsory grammar rules. Se
 - Assess listening/reading comprehension and written production periodically, not just spoken grammar. At each monthly checkpoint compare new material of similar difficulty and verify genuine improvement, not hours or completed tasks.
 - Completion: across multiple fresh, unassisted tasks, assess all four skill areas against official B2 descriptors; recommend an independent CEFR-aligned assessment if feasible. No guaranteed B2 claim until credible evidence. After reaching the agreed criterion, transition to maintenance.
 
-At weekly review: planned versus actual time; independent outcome evidence; at most two priority errors; decide continue/repeat/simplify; choose one improvement and next week’s five sessions. Write one compact record in the progress file and link from the current issue or project update, never duplicate the curriculum elsewhere.
-
-ClickUp [main goal](https://app.clickup.com/t/1k5qhvydw2p) retains the calendar and high-level outcome; daily lesson content and evidence live here. Only five current-week appointments are scheduled.
+Teacher-process rubric, assessed independently by Vera: preparation, uninterrupted opening, actual minutes and phases, 1–2 meaningful corrections after speaking, concise mobile delivery, independent transfer, and evidence recording. Label pass / partial / missing evidence. The review sequence and record ownership are in [README §10](README.md#10-monitoring-reporting-and-continuous-improvement).
 
 ## Research basis
 - [CEFR qualitative aspects of spoken language use](https://www.coe.int/en/web/common-european-framework-reference-languages/table-3-cefr-3.3-common-reference-levels-qualitative-aspects-of-spoken-language-use).
@@ -51,3 +45,4 @@ ClickUp [main goal](https://app.clickup.com/t/1k5qhvydw2p) retains the calendar 
 - [Cambridge English Grammar Profile](https://www.cambridge.org/elt/blog/2015/11/11/introducing-english-grammar-profile-1-building-profile/) for alternative structures/examples when useful; no finite mandatory grammar list.
 - [British Council / Eaquals Core Inventory](https://www.teachingenglish.org.uk/sites/teacheng/files/pub-british-council-eaquals-core-inventoryv2.pdf), optional examples of skills/structures, not a universal list.
 - [Spaced practice meta-analysis](https://doi.org/10.1111/lang.12479); the 1/3/7-day intervals are a trial, not prescribed by the paper.
+- Ava's comparative findings: [past-tense form-focused feedback](https://doi.org/10.1017/S0272263109990519), [speaking task repetition](https://doi.org/10.1017/S0272263116000085), [meaningful input vs output](https://www.cambridge.org/core/journals/studies-in-second-language-acquisition/article/abs/processing-instruction-and-meaningful-outputbased-instruction-effects-on-second-language-development/9BB6C5A6F2C129AEA2AA1574238FE762). Group-study evidence informs methods, does not prove which is best for Arash. 
