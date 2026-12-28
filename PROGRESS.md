@@ -28,5 +28,13 @@ Priorities: (1) independent use of past continuous versus past simple in context
 - **Pass:** did not advance to new grammar without independent use of the current target.
 - **One corrective action for next session:** begin with a fresh, timed, uninterrupted five-minute narrative before any teaching/modeling/correction; log spontaneous target use and verified completion/duration of each phase. Keep feedback after the independent attempt and concise.
 
+## 2026-12-28 — Ava's method-selection interview
+
+- Learner self-report: listening difficulty is primarily speech speed and unfamiliar word meanings; independent listening baseline remains unassessed.
+- Learner unsure about tense retrieval under extra thinking time. Teacher hypothesis from practice: rapid past-form retrieval is a major bottleneck and past-progressive structure is not yet stable; verify through independent tasks.
+- Learner prefers both short real-life scenario conversations and listening/story retelling followed by deeper discussion, with a brief explanation before instructional practice rather than textbook-only study.
+- Learner can do stationary, focused practice after exercise and breakfast, before starting daily work. Use that time for reading/writing and assessments; do not require extra study hours.
+- Ava will finalize the proposed comparison of two evidence-supported methods; new trial criteria/schedule require owner review.
+
 ## Weekly review template
 Date / week | Planned vs actual minutes | New speaking sample and assistance | Listening/reading/writing evidence | Target accuracy/retention | 1–2 high-priority errors | Decision and one improvement | Next action.
