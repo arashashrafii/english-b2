@@ -53,6 +53,11 @@ Execution cadence and milestones are defined in section 7. Use the existing plan
 
 ### 6. Resources and tools
 
+- **Accountable:** Ava, the independent instructional designer; Dot implements the approved methods and resources.
+- **Selection sequence:** Vera first independently evaluates the learner's actual skill baseline and weaknesses. Ava then selects an evidence-informed, personalized teaching method based on the evaluation, B2 goal, learning preferences and five-hour weekly capacity. Only then identify the specific resources and tools needed for that method.
+- **Cost:** zero additional budget; prioritize free resources and existing tools. Any exception requires the owner's approval.
+- **Deliverable:** Ava records exact resources, links, purpose and planned use here or in the linked learning plan. Initial selection is due before the next lesson; reassess at the existing weekly review if learning evidence warrants a change. Specific resources are pending the initial independent evaluation.
+
 ### 7. Schedule and milestones
 
 ### 8. Success criteria and assessment
