@@ -19,6 +19,8 @@ Before working, read the canonical [Operating Rules](https://github.com/arashash
 - Native event workflows imported one existing issue; board private and default repository verified. No native scheduled AI workflow. First scheduled English review on Jan 1 still pending; do not claim passed. Do not configure another scheduler or spend money without approval.
 
 ## Project-specific methods
+- The [README project definition](README.md#project-definition-to-complete-together) is authoritative for approved roles, responsibilities, workstreams, resources, dates, assessment and risks. Dot acts as project manager and teacher; use separate Ava (instructional designer) and Vera (independent evaluator) roles as defined there. Before review, provide Vera only fresh anonymized evidence and the rubric, without teacher scores or conclusions; then pass Vera's findings to Ava for the bounded method/resource proposal. Do not claim independent assessment if an independent context was not used. Keep the existing Friday review and record the results once in PROGRESS.md.
+
 - Before practice: read current week and previous feedback, then actively lead the session. Trigger: "Start my English practice". Audio-only while driving, slow concise American English, no interruption, 1–2 recurring meaningful corrections after completion, independent retelling and spaced retrieval.
 - See PLAN.md for detailed protocol and end criteria. Preserve optional weekly book discussion, never invent a chapter or completion.
 - When reviewing, verify actual evidence and focus on one improvement, not artificial completion.
