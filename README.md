@@ -42,6 +42,15 @@ Dot manages the project and teaches. The separate instructional designer indepen
 
 ### 5. Workstreams and deliverables
 
+| Workstream | Owner | Deliverable |
+|---|---|---|
+| Instructional design | Ava | A proposed weekly learning plan with evidence-based methods, a concrete target and practice/assessment activities. |
+| Teaching | Dot | Conducted learning sessions and concise factual practice and feedback records in [PROGRESS.md](PROGRESS.md). |
+| Independent evaluation | Vera | Separate assessment report covering learner performance and teacher adherence, supported by fresh evidence. |
+| Project management | Dot | Current scheduled commitments, a concise progress review and documented next actions or owner decision requests. |
+
+Execution cadence and milestones are defined in section 7. Use the existing plan and progress records; no duplicate documentation.
+
 ### 6. Resources and tools
 
 ### 7. Schedule and milestones
