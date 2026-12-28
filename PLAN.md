@@ -15,6 +15,15 @@
 
 Do not rephrase correct sentences, offer automatic praise or teach unrelated grammar. Start morning practice with an English greeting. Use English slowly and clearly unless Persian is requested for explanation. Begin practice on the phrase “Start my English practice.” Reconstruct the story with different times and contexts (inspired by the learner’s experience with Hoge); do not simply repeat memorized sentences. The learner may use Persian reading of Thinking, Fast and Slow during one weekly session; ask which concept was actually read and discuss it in English. No compulsory chapter/page count.
 
+## Personalized method trial (2027-01-03–07)
+
+Owner agreed to gradually compare learning methods using actual outcomes rather than presume a winner. Ava's interview and Vera's initial independent evidence are in [PROGRESS.md](PROGRESS.md). Main practice preferably after exercise and breakfast, before daily work; an optional short English conversation before bed is permitted if convenient, not required homework or a separate time commitment.
+
+- Two candidates: **A, real-life interaction first** (practical scenario, natural conversation, brief post-task feedback and transfer to a new case); **B, structured listening first** (short American-English story/audio, meaning check, independent retell and related fresh conversation). Both contain meaningful input/output, one or two specific corrections, brief explanation after the cold assessment, and spaced retrieval.
+- At Friday Jan 1 review, Ava and Vera use actual evidence to select a shared weekly target (retain the past-time contrast if not independently demonstrated), then Dot plans Jan 3–7 within the existing five hours. Two 45-minute A and two 45-minute B blocks on Sun–Wed in balanced A-B-B-A or B-A-A-B order, each within an existing 60-minute appointment, retaining the agreed five-minute unassisted opening and remaining common practice. Thursday completes the delayed checks and regular practice. No added compulsory hours or paid services.
+- Primary outcome: change in independently appropriate target-form contexts from the cold opening to the next day's fresh comparable task (~24h); record correct/attempted, natural valid alternatives, and insufficient evidence rather than force forms. Vera evaluates anonymized samples blind to the method labels and teacher grades. Match topic familiarity, target opportunities, feedback cap and practice time; note engagement and feasibility briefly.
+- Compare both methods cautiously at the normal Friday Jan 8 review. A small within-person trial may have carryover/context effects, and cannot prove a universally optimal method. Retain the better-supported practical approach or blend/recheck at normal reviews if inconclusive; no new rigid pass percentage or scope change without owner approval.
+
 ## Nine-month direction
 | Phase | Main outcomes | Examples |
 |---|---|---|
