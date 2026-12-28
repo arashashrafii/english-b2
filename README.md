@@ -24,6 +24,9 @@ Train and assess all four English skills up to B2, five hours per week. C1 and n
 
 ### 3. Stakeholders
 
+- Arash Ashrafi: project owner, learner and primary beneficiary; needs independently demonstrated B2 proficiency.
+- Assigned AI assistant: delivery participant, responsible for instruction and project management; accountable for the agreed learning process and verified progress records.
+
 ### 4. Roles, responsibilities and decision authority
 
 ### 5. Workstreams and deliverables
