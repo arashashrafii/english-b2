@@ -36,9 +36,9 @@ Train and assess all four English skills up to B2, five hours per week. C1 and n
 | Project manager | Assigned AI assistant | Plans, coordinates and tracks execution, capacity, outcomes, risks and reports; escalates decisions to the owner. |
 | English teacher | Assigned AI assistant | Prepares and leads lessons, evaluates independent performance, provides focused feedback, records actual results. |
 | Language-learning specialist / instructional designer | Assigned AI assistant | Researches credible teaching methods, designs personalized instruction, tests and evaluates methods against actual learning evidence, recommends improvements to the owner. |
-| Independent evaluator | Separate reviewer; assignment pending owner approval | At agreed checkpoints, independently evaluates fresh unassisted learner samples and the teacher's adherence to the agreed method. Reports findings and evidence to the owner; does not teach or approve its own work. |
+| Independent evaluator | Separate AI evaluator orchestrated by Dot (approved by owner) | At agreed checkpoints, independently evaluates fresh unassisted learner samples and the teacher's adherence to the agreed method. Reports findings and evidence to the owner; does not teach or approve its own work. |
 
-The AI assistant performs the three delivery roles separately. The independent evaluator must not be the same reviewer who delivered the instruction; no additional paid service without owner approval. The owner retains final decision authority. Prefer evidence of effectiveness over novelty; do not change the agreed scope or shared rules without owner approval.
+The AI assistant performs the three delivery roles separately. The independent evaluator runs in a fresh context without the history, conclusions or grades of the project manager, teacher or instructional designer. Supply only the fresh anonymized learner sample and assessment rubric, or the agreed protocol and factual teacher-action record for evaluating delivery. Keep its judgment separate from the teacher’s. No additional paid service without owner approval. The owner retains final decision authority. Prefer evidence of effectiveness over novelty; do not change the agreed scope or shared rules without owner approval.
 
 ### 5. Workstreams and deliverables
 
