@@ -16,7 +16,11 @@ The assistant leads lessons and records only verified performance. Arash practic
 
 ### 1. Purpose and objectives
 
+Reach practical, independently demonstrated CEFR B2 from B1 across listening, reading, speaking and writing, without relying on teacher assistance during assessment.
+
 ### 2. Scope and boundaries
+
+Train and assess all four English skills up to B2, five hours per week. C1 and native-like accent are outside the scope. See [Learning plan](PLAN.md) for methods and schedule.
 
 ### 3. Stakeholders
 
