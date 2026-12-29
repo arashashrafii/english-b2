@@ -41,5 +41,35 @@ Priorities: (1) independent use of past continuous versus past simple in context
 - Ava's provisional recommendation: short relevant reading/listening, independent explanation or retell, then simulated work meetings; use focused tense and word-retrieval practice without interruption. Practice material may prioritize professional communication while retaining the broad B2 outcome and existing method trial; no new hours, costs or final method selection.
 - Learner explicitly requested slow, short B1-level English and no automatic repetition or unsolicited Persian. Session ended due to poor audio connection, with intake evidence sufficient for an initial proposal. Independent assessment of four skills and fresh timed opening are still pending; Vera will assess actual outcomes independently.
 
+## Session record template
+
+Append one record per actual or missed session; update the same ID if it continues. Preserve earlier evidence. Keep each field brief and use `NA` when a task was not assessed or evidence is unavailable. Do not enter scores merely to fill a template.
+
+| Field | Record |
+|---|---|
+| Session | ISO date, week/session number, active issue and lesson link |
+| Status | planned / partial / completed / missed; reason if not completed |
+| Preparation | GitHub references checked (yes/no; blocker if no) |
+| Time | Actual minutes by four phases; total; NA if not timed |
+| Target and method | Intended target, input/resource ID, method; note any deviation |
+| Independent evidence | Fresh opening prompt, actual duration, brief verified examples or observations; independent vs assisted explicitly labeled |
+| Skill evidence | Target appropriate uses / opportunities attempted; listening and reading correct / attempted where tested; writing brief evidence; NA otherwise |
+| Feedback | 1–2 recurring meaningful errors; concise correction after speech |
+| Transfer/retention | New independent application today or on next-day check; correct / attempted, or NA |
+| Next action | One concrete practice or assessment target and any blocker |
+
+Record actual observations, not model assumptions, and no full private transcripts or recordings. Use the same record ID in the weekly review. Board/issue links the record; ClickUp tracks time only.
+
 ## Weekly review template
-Date / week | Planned vs actual minutes | New speaking sample and assistance | Listening/reading/writing evidence | Target accuracy/retention | 1–2 high-priority errors | Decision and one improvement | Next action.
+
+One entry per week, after Vera's independent assessment then Ava's method recommendation. Report date/week, planned vs actual minutes, referenced session IDs, test task/difficulty and assistance level, plus the following evidence grid. Use equivalent fresh tasks, not the same memorized responses.
+
+| Skill | Evidence and measure | Current | Comparable prior | Trend |
+|---|---|---|---|---|
+| Speaking | Fresh sample; clarity, fluency, accuracy, range, interaction scored separately (PLAN 0–3 rubric); target correct/attempted | NA | NA | NA |
+| Listening | Novel audio, one independent listen; main idea/details correct/attempted | NA | NA | NA |
+| Reading | New text of similar level; comprehension correct/attempted | NA | NA | NA |
+| Writing | New independent text; task fulfillment, coherence, range and accuracy described against level descriptors | NA | NA | NA |
+| Delayed retention | Comparable target use next day or spaced check; correct/attempted | NA | NA | NA |
+
+**Vera (independent):** evidence limitations and teacher process (pass/partial/missing evidence for each protocol item); no automatic CEFR conversion. **Ava:** one evidence-supported method/resource/target adjustment or retain, with rationale. **Dot:** one next action, next week's issue/link and five time commitments; note decisions needing owner approval. At monthly checkpoint include four-skill CEFR descriptor comparison and uncertainty, without declaring B2 unless supported across multiple unassisted tasks. Do not calculate trends across noncomparable samples; use NA.
