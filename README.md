@@ -2,7 +2,9 @@
 
 Private personal learning project (not software or Zehno).
 
-**Start here:** [PLAN](PLAN.md) — teaching and assessment | [Current week](weeks/2026-12-27.md) — lesson material | [PROGRESS](PROGRESS.md) — actual evidence | [Board](https://github.com/users/arashashrafii/projects/6) — work | [ClickUp](https://app.clickup.com/t/1k5qhvydw2p) — schedule.
+**For your next lesson, open [Current week](weeks/2026-12-27.md) first.** Listen/read the exact source shown in the lesson card (optional advance preparation); Dot handles everything else.
+
+**Project references:** [PLAN](PLAN.md) — teaching and assessment | [Current week](weeks/2026-12-27.md) — lesson material | [PROGRESS](PROGRESS.md) — actual evidence | [Board](https://github.com/users/arashashrafii/projects/6) — work | [ClickUp](https://app.clickup.com/t/1k5qhvydw2p) — schedule.
 
 ## Project definition
 
@@ -36,9 +38,9 @@ Ava and Vera are separate AI agents coordinated by Dot. Vera assesses fresh anon
 | Dot (manager) | Current schedule, concise review, next actions and decision requests. |
 
 ### 6. Resources and tools
-**90-day backbone, through March 27:** ELLLO Sound Grammar: [B1](https://www.elllo.org/book/B1/index.html), [B2](https://www.elllo.org/book/B2/index.html), [free worksheets/audio](https://www.elllo.org/book/worksheets.html), [natural listening](https://www.elllo.org/levels/index.htm). Ava compared [VOA Level 2](https://learningenglish.voanews.com/p/6765.html) and [USA Learns](https://www.usalearns.org/usa-learns-overview); ELLLO offers flexible leveled, short audio/scripts without new account or cost. Dialogues may be scripted and accents vary; playback not verified.
+**Current 90-day resource hypothesis (through March 27, subject to evidence):** ELLLO Sound Grammar: [B1](https://www.elllo.org/book/B1/index.html), [B2](https://www.elllo.org/book/B2/index.html), [free worksheets/audio](https://www.elllo.org/book/worksheets.html), [natural listening](https://www.elllo.org/levels/index.htm). Ava compared [VOA Level 2](https://learningenglish.voanews.com/p/6765.html) and [USA Learns](https://www.usalearns.org/usa-learns-overview); ELLLO offers flexible leveled, short audio/scripts without new account or cost. Dialogues may be scripted and accents vary; playback not verified.
 
-Vera's assessment informs Ava's method and resource choice. Each week Ava selects one unit, 2–3 short dialogues and a related natural-listening item if useful; reserve unseen material for assessment. Supplement only for a documented gap; Dot verifies access. Specific selections live in the current week file; method in PLAN.
+Vera's assessment informs Ava's method and resource choice. Each week has one coherent communication theme and a clearly ordered sequence of direct source links, with one core dialogue/story revisited and applied in new situations. Grammar is support, not the organizing curriculum. Keep unseen assessment material separate from preparation. See the [resource comparison and learner-facing design](PLAN.md#learner-first-course-design-dec-29-refinement); direct access to lesson 11 and an MP3 was tested on the learner's laptop on Dec 29, not actual playback. No extra homework or resource search by the learner. Specific selections live in the current week file.
 
 ### 7. Schedule and milestones
 - Sun–Thu: five 60-minute sessions, preferably after exercise and breakfast. Optional short night conversation, no extra commitment.
