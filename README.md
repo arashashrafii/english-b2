@@ -57,6 +57,6 @@ Five hours/week, zero new expense; while driving audio-only and low-distraction,
 - Missing evidence or assistant access → mark unknown, use documented plan and board; never invent completion.
 
 ### 10. Monitoring, reporting and continuous improvement
-After each session Dot records actual time, phase completion, independent versus assisted performance, 1–2 recurring errors and next action in PROGRESS. Friday Vera evaluates, Ava proposes at most one essential improvement, Dot records one review and schedules the existing five commitments. Link from board/issue, do not duplicate evidence; owner approves material changes.
+The [mandatory session and review gates](AGENTS.md#execution) define when each agent acts. The [session and weekly record templates](PROGRESS.md#session-record-template) are the sole evidence log; the board/active issue tracks plan, status and links. Friday Vera → Ava → Dot reviews the four skills and retention; a monthly checkpoint compares fresh tasks against B2 descriptors. No session closure without a verified record and next action. Owner approves material changes.
 
 [Shared Operating Rules](https://github.com/arashashrafii/operating-rules/blob/main/RULES.md) · [Agent instructions](AGENTS.md).
