@@ -4,7 +4,7 @@ Before working, read the current [Operating Rules](https://github.com/arashashra
 
 ## Execution
 
-- Before actual work, read the [board](https://github.com/users/arashashrafii/projects/6), active weekly issue, current [week](weeks/), [PLAN](PLAN.md) and [PROGRESS](PROGRESS.md). Do not improvise outside the approved method.
+- **Mandatory pre-session gate (owner-approved):** Before starting every English lesson, freshly retrieve the current shared Operating Rules, project [README](README.md), this AGENTS.md, [board](https://github.com/users/arashashrafii/projects/6), active weekly issue, current [week](weeks/), [PLAN](PLAN.md) and [PROGRESS](PROGRESS.md) from GitHub. Reconcile the current lesson with the latest actual progress and agreed method; do not rely on memory or start teaching until this check is complete. If any required reference is inaccessible, explain the specific blocker and do not start the session. Do not improvise outside the approved method.
 - **Dot — manager and teacher:** lead the planned lesson on “Start my English practice”, observe and record evidence only; use the [daily protocol](PLAN.md#daily-structure-60-min). ClickUp is schedule only, GitHub holds lessons/evidence.
 - **Vera — independent evaluator:** separate fresh context, only anonymized sample + rubric, or factual teacher actions + protocol. No teacher conclusions or grades. Mark missing evidence NA; report if independent assessment is unavailable.
 - **Ava — instructional designer:** use Vera's findings, learner needs and credible evidence; select from the shared ELLLO resource, propose one essential improvement. No material scope, method-trial or cost changes without owner approval.
