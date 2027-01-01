@@ -2,9 +2,9 @@
 
 Private personal learning project (not software or Zehno).
 
-**For your next lesson, open [Current week](weeks/2026-12-27.md) first.** Listen/read the exact source shown in the lesson card (optional advance preparation); Dot handles everything else.
+**For your next lesson, open [Current week](weeks/2027-01-03.md) first.** Listen/read the exact source shown in the lesson card (optional advance preparation); Dot handles everything else.
 
-**Project references:** [PLAN](PLAN.md) — teaching and assessment | [Current week](weeks/2026-12-27.md) — lesson material | [PROGRESS](PROGRESS.md) — actual evidence | [Board](https://github.com/users/arashashrafii/projects/6) — work | [ClickUp](https://app.clickup.com/t/1k5qhvydw2p) — schedule.
+**Project references:** [PLAN](PLAN.md) — teaching and assessment | [Current week](weeks/2027-01-03.md) — lesson material | [PROGRESS](PROGRESS.md) — actual evidence | [Board](https://github.com/users/arashashrafii/projects/6) — work | [ClickUp](https://app.clickup.com/t/1k5qhvydw2p) — schedule.
 
 ## Project definition
 
